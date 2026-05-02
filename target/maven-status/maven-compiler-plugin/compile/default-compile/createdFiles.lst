@@ -1,0 +1,4 @@
+com\klef\fsad\exam\servlet\ServiceServlet.class
+com\klef\fsad\exam\dao\ServiceDAO.class
+com\klef\fsad\exam\model\Service.class
+com\klef\fsad\exam\util\HibernateUtil.class

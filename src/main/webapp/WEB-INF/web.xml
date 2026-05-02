@@ -1,0 +1,10 @@
+<web-app>
+<servlet>
+<servlet-name>ServiceServlet</servlet-name>
+<servlet-class>com.klef.fsad.exam.servlet.ServiceServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>ServiceServlet</servlet-name>
+<url-pattern>/ServiceServlet</url-pattern>
+</servlet-mapping>
+</web-app>
